@@ -18,7 +18,7 @@
 ## Activity - 3: Morphological Chart					
 |Serial No.|Subfunctions|Means 1|Means 2|Means 3|Means 4|
 |----------|------------|-------|-------|-------|-------|
-|1|Painting Material|Brush|Spray|Roller|
+|1|Painting|Spray<Img src="http://github.com/Rutuja52/rvs/blob/m...jpg"height=200pxwidth=200px|Roller|Brush|
 |2|Dipping the roller.|Vertical dipping|Horizontal dipping|Roll the roller in paint|	 
 |3|Dry the wall|By inserting a fan|Dry vacuum|Providing heat|Using cloth|
 |4|Paint reservoir|Paint tray|Container|Paint roller tray|	
