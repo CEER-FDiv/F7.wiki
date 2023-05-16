@@ -14,16 +14,8 @@
 ![image](https://user-images.githubusercontent.com/131350051/236607480-e0faebcf-2ace-4173-9362-247faa3e85fb.png)
 
 
-## Activity -3: Sub Systems Identified
-1.Cleaning the wall unit
 
-2.Painting the wall unit
-
-3.Indication unit
-
-
-
-## Activity - 4: Morphological Chart					
+## Activity - 3: Morphological Chart					
 |Serial No.|Subfunctions|Means 1|Means 2|Means 3|Means 4|
 |----------|------------|-------|-------|-------|-------|
 |1|Painting Material|Brush|Spray|Roller|
