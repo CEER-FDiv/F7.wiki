@@ -18,8 +18,9 @@
 ## Activity - 3: Morphological Chart					
 |Serial No.|Subfunctions|Means 1|Means 2|Means 3|Means 4|
 |----------|------------|-------|-------|-------|-------|
-|1|Painting|Spray![Screenshot_20230516-215725_Google](https://github.com/CEER-FDiv/F7/assets/131285604/d92a663a-8485-46d7-8785-7a6ee8cbc826)|Roller![Screenshot_20230516-215623_Google](https://github.com/CEER-FDiv/F7/assets/131285604/1eded1dd-618f-4f78-88c0-056968fb6069)|Brush![Screenshot_20230516-215604_Google](https://github.com/CEER-FDiv/F7/assets/131285604/cc5a82ab-34c5-4099-85b7-80ba2837d7b5)|2|Dipping the roller|Vertical dipping|Horizontal dipping|Roll the roller in paint|	 
-|3|Dry the wall|By inserting a fan|Dry vacuum|Providing heat|Using cloth|
-|4|Paint reservoir|Paint tray|Container|Paint rollertray|	
-|5|Alert system|Emit light|Sound signals|Automatic turning off|
+|1|Painting|Spray![Screenshot_20230516-215725_Google](https://github.com/CEER-FDiv/F7/assets/131285604/d92a663a-8485-46d7-8785-7a6ee8cbc826)|Roller![Screenshot_20230516-215623_Google](https://github.com/CEER-FDiv/F7/assets/131285604/1eded1dd-618f-4f78-88c0-056968fb6069)|Brush![Screenshot_20230516-215604_Google](https://github.com/CEER-FDiv/F7/assets/131285604/cc5a82ab-34c5-4099-85b7-80ba2837d7b5)
+|2|Dipping the roller|Vertical dipping|Horizontal dipping|Roll the roller in paint|	 
+|3|Dry the wall|By inserting a fan![Screenshot_20230516-223711_Google](https://github.com/CEER-FDiv/F7/assets/131285604/e069aa40-2783-4183-9067-24945737e449)|Dry vacuum|Providing heat|Using cloth![Screenshot_20230516-223555_Google](https://github.com/CEER-FDiv/F7/assets/131285604/cff8a61f-07cf-4066-9898-386d2403b323)|
+|4|Paint reservoir|Paint tray![Screenshot_20230516-223356_Google](https://github.com/CEER-FDiv/F7/assets/131285604/311feb32-0192-4b2a-847e-286954dd1564)|Container![Screenshot_20230516-223319_Google](https://github.com/CEER-FDiv/F7/assets/131285604/ea8221c3-2892-4ca3-97b3-22abdcb314f7)|Paint roller tray![Screenshot_20230516-223253_Google](https://github.com/CEER-FDiv/F7/assets/131285604/ff671069-9eef-4deb-8eb4-052ad3627692)|	
+|5|Alert system|Emit light![Screenshot_20230516-223135_Google](https://github.com/CEER-FDiv/F7/assets/131285604/ac5543d5-5c29-4f5e-83b6-f299863466d0)|Sound signals![Screenshot_20230516-223225_Google](https://github.com/CEER-FDiv/F7/assets/131285604/81b848e1-a079-4fce-bebd-0a6ca788b784)|Automatic turning off|
 				
