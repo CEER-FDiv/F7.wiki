@@ -52,4 +52,13 @@
 |5|Alert system|Emit light![Screenshot_20230516-223135_Google](https://github.com/CEER-FDiv/F7/assets/131285604/ac5543d5-5c29-4f5e-83b6-f299863466d0)|Sound signals![Screenshot_20230516-223225_Google](https://github.com/CEER-FDiv/F7/assets/131285604/81b848e1-a079-4fce-bebd-0a6ca788b784)|Automatic turning off|
 
 ## Activity 2.7: Concept Generation 
+Conecpt 1:
+![IMG-20230518-WA0011](https://github.com/CEER-FDiv/F7/assets/131285604/c68f5de7-dfcc-4ed5-85ff-560d87145dda)
+
+Concept 2:
+![IMG-20230518-WA0010](https://github.com/CEER-FDiv/F7/assets/131285604/3b7df9eb-7994-4193-aaae-70f3d8c359f9)
+
+Concept 3:
+![IMG-20230518-WA0009](https://github.com/CEER-FDiv/F7/assets/131285604/79d7050c-5f4d-4051-9cd1-f539f39dc6fc)
+
 				
