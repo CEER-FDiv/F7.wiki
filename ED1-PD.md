@@ -22,8 +22,8 @@ A painting contractor needs a device which will help the manual painter to paint
 
 
 
-## 1.2 Basic Survey and requirements <br>
-              Table 2: Observation from a literature survey <br>
+## 1.2 Basic Survey and requirements 
+              
 |Sl.No|	Observation from Surveys|Requirements|
 |-----|-------------------------|------------|
 |1.|Weight of Machine|It should be easy to carry and transportable|
