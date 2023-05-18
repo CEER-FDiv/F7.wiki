@@ -34,10 +34,8 @@ A painting contractor needs a device which will help the manual painter to paint
 
 
 
-## 1.3 Identifying Client's Objectives <br>
-Step 1: Prepare a list of design objectives <br>
-
-            Table 3: Objectives identified <br>
+## 1.3 Identifying Client's Objectives  
+ 
 |Sl.No|Objectives|
 |-----|----------|
 |01|Machine should be Semi-automatic.|
@@ -45,7 +43,7 @@ Step 1: Prepare a list of design objectives <br>
 |03|Machine should be hygienic.|
 |04|Machine should be User-friendly.|
 
-## Problem Defination Version 1.1:-<br>
+## Problem Defination Version 1.1:
 
 Design a semi-automatic wall painting machine, which is able to do uniform painting process, it should be portable and user friendly.
 
