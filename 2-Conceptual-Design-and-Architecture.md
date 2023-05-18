@@ -24,19 +24,19 @@
 3.Indication unit
 
 ## Activity 2.5: Interaction details
-|Subsystem 1|Subsystem 2|Subsystem 3|Subsystem 4|
+|Wall cleaning unit|Wall painting unit|Indication unit|Subsystem 4|
 |-----------|-----------|-----------|------------------|
 |Spatial|   |||
 |Data||✔️|
 |Material|✔️||
 
-|Subsystem 2|Subsystem 1|Subsystem 2|Subsystem 3|
+|Wall painting unit|Cleaning unit|Indication unit|Subsystem 3|
 |------------|----------|-------------------|-----------|
 |Spatial||||
 |Data||✔️|
 |Material|✔️|||
 
-|Subsystem 3|Subsystem 1|Subsystem 3|Subsystem 4|
+|Indication unit|Wall painting unit|Cleaning unit|Subsystem 4|
 |-----------|-----------|-------------------|----------|
 |Spatial||||
 |Data|✔️|✔️|
