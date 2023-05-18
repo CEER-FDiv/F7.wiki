@@ -1,4 +1,4 @@
-## Activity 1			
+## Activity 2.1		
 |TEAM5|Functions from User Perspective|Functions from Designer perspective|
 |-----|-------------------------------|-----------------------------------|	
 |1|The machine should paint the wall uniformly.|The machine should have a paint reservoir|	
@@ -9,13 +9,17 @@
 |6||It should check whether the wall is painted or not.|
 |7||It should dip the roller into the paint,lift and paint wall.|
 
-## Activity 2
+## Activity 2.2: Functions Tree
 
 ![image](https://user-images.githubusercontent.com/131350051/236607480-e0faebcf-2ace-4173-9362-247faa3e85fb.png)
 
+## Activity 2.3: Function Clustering 
+![Screenshot_20230517-225813_WhatsApp](https://github.com/CEER-FDiv/F7/assets/131285604/7dde051d-8ba8-40ed-90eb-7e4de51bbda0)
 
 
-## Activity - 3: Morphological Chart					
+
+
+## Activity - 2.6: Morphological Chart					
 |Serial No.|Subfunctions|Means 1|Means 2|Means 3|Means 4|
 |----------|------------|-------|-------|-------|-------|
 |1|Painting|Spray![Screenshot_20230516-215725_Google](https://github.com/CEER-FDiv/F7/assets/131285604/d92a663a-8485-46d7-8785-7a6ee8cbc826)|Roller![Screenshot_20230516-215623_Google](https://github.com/CEER-FDiv/F7/assets/131285604/1eded1dd-618f-4f78-88c0-056968fb6069)|Brush![Screenshot_20230516-215604_Google](https://github.com/CEER-FDiv/F7/assets/131285604/cc5a82ab-34c5-4099-85b7-80ba2837d7b5)
