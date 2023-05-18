@@ -1,5 +1,4 @@
-## Activity 1:Conceptual Design and Product Architecture 
-![Screenshot_20230517-225813_WhatsApp](https://github.com/CEER-FDiv/F7/assets/131285604/360bfca4-5d7d-47c4-8656-a1f74a243e10)
+
 
 
 
