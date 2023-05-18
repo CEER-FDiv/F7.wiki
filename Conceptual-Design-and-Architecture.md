@@ -23,6 +23,24 @@
 
 3.Indication unit
 
+## Activity 2.5: Interaction details
+|Subsystem 1|Subsystem 2|Subsystem 3|Subsystem 4|
+|-----------|-----------|-----------|------------------|
+|Spatial|   |||
+|Data||✔️|
+|Material|✔️||
+
+|Subsystem 2|Subsystem 1|Subsystem 2|Subsystem 3|
+|------------|----------|-------------------|-----------|
+|Spatial||||
+|Data||✔️|
+|Material|✔️|||
+
+|Subsystem 3|Subsystem 1|Subsystem 3|Subsystem 4|
+|-----------|-----------|-------------------|----------|
+|Spatial||||
+|Data|✔️|✔️|
+|Material||||
 
 ## Activity - 2.6: Morphological Chart					
 |Serial No.|Subfunctions|Means 1|Means 2|Means 3|Means 4|
@@ -32,4 +50,6 @@
 |3|Dry the wall|By inserting a fan![Screenshot_20230516-223711_Google](https://github.com/CEER-FDiv/F7/assets/131285604/e069aa40-2783-4183-9067-24945737e449)|Dry vacuum|Providing heat![Screenshot_20230517-193718_Google](https://github.com/CEER-FDiv/F7/assets/131285604/9bbf8876-4015-4872-8d36-2aa6feeb8821)|Using cloth![Screenshot_20230516-223555_Google](https://github.com/CEER-FDiv/F7/assets/131285604/cff8a61f-07cf-4066-9898-386d2403b323)|
 |4|Paint reservoir|Paint tray![Screenshot_20230516-223356_Google](https://github.com/CEER-FDiv/F7/assets/131285604/311feb32-0192-4b2a-847e-286954dd1564)|Container![Screenshot_20230516-223319_Google](https://github.com/CEER-FDiv/F7/assets/131285604/ea8221c3-2892-4ca3-97b3-22abdcb314f7)|Paint roller tray![Screenshot_20230516-223253_Google](https://github.com/CEER-FDiv/F7/assets/131285604/ff671069-9eef-4deb-8eb4-052ad3627692)|	
 |5|Alert system|Emit light![Screenshot_20230516-223135_Google](https://github.com/CEER-FDiv/F7/assets/131285604/ac5543d5-5c29-4f5e-83b6-f299863466d0)|Sound signals![Screenshot_20230516-223225_Google](https://github.com/CEER-FDiv/F7/assets/131285604/81b848e1-a079-4fce-bebd-0a6ca788b784)|Automatic turning off|
+
+## Activity 2.7: Concept Generation 
 				
