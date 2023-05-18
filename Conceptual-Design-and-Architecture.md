@@ -16,7 +16,12 @@
 ## Activity 2.3: Function Clustering 
 ![Screenshot_20230517-225813_WhatsApp](https://github.com/CEER-FDiv/F7/assets/131285604/7dde051d-8ba8-40ed-90eb-7e4de51bbda0)
 
+## Activity 2.4: Sub Systems Identification 
+1.Wall cleaning unit
 
+2.Wall painting unit
+
+3.Indication unit
 
 
 ## Activity - 2.6: Morphological Chart					
